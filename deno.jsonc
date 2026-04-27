@@ -1,0 +1,14 @@
+{
+  "tasks": {
+    "build": "astro build"
+  },
+  "imports": {
+    "@qwik.dev/astro": "npm:@qwik.dev/astro@^1.0.1",
+    "@qwik.dev/core": "npm:@qwik.dev/core@^2.0.0-beta.32",
+    "astro": "npm:astro@^6.1.9"
+  },
+  "nodeModulesDir": "auto",
+  "allowScripts": ["npm:esbuild", "npm:sharp"],
+  "exclude": ["dist"],
+  "lock": false
+}
